@@ -9,7 +9,7 @@ st.set_page_config(
 )
 
 DATA = Path(__file__).resolve().parent / "data"
-EDA_PATH = str(Path(__file__).resolve().parent / "data" / "eda_category_summary")
+EDA_PATH = DATA / "eda_category_summary"
 OVERALL_PATH = DATA / "model_overall_metrics"
 PERCAT_PATH = DATA / "model_metrics_by_category"
 BRANDS_PATH = DATA / "eda_top_brands"
