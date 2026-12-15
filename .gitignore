@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.crc
+
+data/train.parquet
+data/validation.parquet
+data/cleaned_products.parquet/
+data/model_overall_metrics/
+data/model_metrics_by_category/
+data/model_predictions_sample/
